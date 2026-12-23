@@ -1,0 +1,8 @@
+# Lint settings. CI runs `ruff check .` with the ruff version pinned in
+# requirements-dev.txt.
+target-version = "py312"
+extend-exclude = ["*.md"]  # only .py files; code samples in docs stay as written
+
+[lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]  # long lines: some locators and assertions read better unwrapped
